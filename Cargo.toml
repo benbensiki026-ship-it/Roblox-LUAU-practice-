@@ -1,0 +1,20 @@
+[package]
+name = "roblox-luau-practice"
+version = "1.0.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "A comprehensive Roblox Luau interpreter and practice tool written in Rust"
+repository = "https://github.com/yourusername/roblox-luau-practice"
+license = "MIT"
+keywords = ["luau", "roblox", "interpreter", "practice", "scripting"]
+categories = ["development-tools", "parser-implementations"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev]
+opt-level = 0
